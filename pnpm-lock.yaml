@@ -189,8 +189,8 @@ importers:
         specifier: ^2.0.0
         version: 2.6.0
       agents:
-        specifier: ^0.35.0
-        version: 0.35.1(@babel/core@8.0.1)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/server@2.6.0)(rolldown@1.2.4)(zod@4.6.7)
+        specifier: ^0.37.0
+        version: 0.37.1(@babel/core@8.0.1)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/server@2.6.0)(rolldown@1.2.4)(zod@4.6.7)
       hono:
         specifier: ^4.13.2
         version: 4.13.27
@@ -1012,18 +1012,18 @@ packages:
     resolution: {integrity: sha512-kja8j7PjmncONqaTsB8fQ+wE2mSU2DJ9D4XKoJ5PFWIdRMa6SLSN1ff4mOr4jCbfRSsxR4keIiySJU0N9T5hIQ==}
     engines: {node: '>= 8.0.0'}
 
-  agents@0.35.1:
-    resolution: {integrity: sha512-nWVV+XtOv+RqLqjks7aKKvk2ABCwhhxaqfUiB89fmt2F/+vUUf+FC3chgjIZEgkb98bvFywQxaiDT8SU9hDtFQ==}
+  agents@0.37.1:
+    resolution: {integrity: sha512-7fdKeKPc/juTouJSzHreRaGB0me2jASJWOIWy0HhJu//zj673RaQKJAQWcNksOLFsOS/o4+1mgYlEyANPZXT4Q==}
     hasBin: true
     peerDependencies:
       '@ai-sdk/provider': ^4.0.22
       '@ai-sdk/react': ^3.0.0 || ^4.0.0
       '@cloudflare/codemode': '>=0.5.0'
-      '@earendil-works/chord': ~1.8.0
-      '@earendil-works/pi-ai': ~1.8.0
-      '@earendil-works/pi-durable': ~1.8.0
-      '@earendil-works/pi-schema': ~1.8.0
-      '@earendil-works/pi-telemetry': ~1.8.0
+      '@earendil-works/chord': ~1.9.0 || ~1.10.0
+      '@earendil-works/pi-ai': ~1.9.0 || ~1.10.0
+      '@earendil-works/pi-durable': ~1.9.0 || ~1.10.0
+      '@earendil-works/pi-schema': ~1.9.0 || ~1.10.0
+      '@earendil-works/pi-telemetry': ~1.9.0 || ~1.10.0
       '@modelcontextprotocol/client': 2.4.0
       '@modelcontextprotocol/sdk': 1.32.2
       '@modelcontextprotocol/server': 2.4.0
@@ -2069,7 +2069,7 @@ snapshots:
     dependencies:
       humanize-ms: 1.2.1
 
-  agents@0.35.1(@babel/core@8.0.1)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/server@2.6.0)(rolldown@1.2.4)(zod@4.6.7):
+  agents@0.37.1(@babel/core@8.0.1)(@babel/runtime@7.29.7)(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/server@2.6.0)(rolldown@1.2.4)(zod@4.6.7):
     dependencies:
       '@babel/plugin-proposal-decorators': 8.0.2(@babel/core@8.0.1)
       '@cfworker/json-schema': 4.1.1
